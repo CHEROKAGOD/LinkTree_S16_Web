@@ -1,0 +1,135 @@
+/* ===== GENERAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #9be7c9, #59c3f0);
+    font-family: "Poppins", sans-serif;
+    padding: 20px; /* Evita que se corte en móviles */
+}
+
+/* ===== TARJETA ===== */
+.card {
+    background: #ffffffcc;
+    backdrop-filter: blur(6px);
+    width: 350px;
+    max-width: 100%;
+    padding: 25px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* ===== FOTO ===== */
+.avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* ===== TEXTO ===== */
+h2 {
+    margin: 15px 0 5px;
+    color: #1e1e1e;
+}
+
+.bio {
+    font-size: 14px;
+    color: #444;
+    padding: 0 10px;
+}
+
+/* ===== BOTONES ===== */
+.links {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.btn {
+    background: #e8fff1;
+    padding: 14px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #2a8f62;
+    font-weight: 600;
+    transition: transform .15s, background .2s;
+    border: 2px solid #2a8f62;
+    font-size: 15px;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background: #2a8f62;
+    color: white;
+}
+
+/* ====== EFECTO CLICK (si usas JS) ====== */
+.btn.clicked {
+    transform: scale(0.95);
+}
+
+/* ======= EFECTO DE LOS BOTONES ==========*/
+.btn i {
+    margin-right: 8px;
+    font-size: 18px;
+}
+
+
+/* ============================
+   📱 MODO RESPONSIVE
+============================ */
+
+/* Para móviles MUY pequeños (280px - 350px) */
+@media (max-width: 350px) {
+    .card {
+        padding: 15px;
+        border-radius: 18px;
+    }
+
+    .avatar {
+        width: 95px;
+        height: 95px;
+    }
+
+    .btn {
+        padding: 12px;
+        font-size: 14px;
+    }
+}
+
+/* Para tablets pequeñas (600px - 768px) */
+@media (min-width: 600px) and (max-width: 768px) {
+    .card {
+        width: 420px;
+        padding: 30px;
+    }
+
+    .btn {
+        padding: 16px;
+        font-size: 16px;
+    }
+}
+
+/* Para pantallas grandes */
+@media (min-width: 1024px) {
+    .card {
+        width: 420px;
+    }
+
+    .avatar {
+        width: 130px;
+        height: 130px;
+    }
+}
